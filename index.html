@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DLA Bau | Sanierung • Renovierung • Gartenpflege</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat',sans-serif;
+}
+
+body{
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1504307651254-35680f356dfd');
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 10%;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.logo span{
+    color:#d4a017;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.hero{
+    height:80%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:3.5rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:1.2rem;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    background:#d4a017;
+    color:white;
+    padding:14px 30px;
+    text-decoration:none;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#b98b13;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:2.2rem;
+    color:#1e293b;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:10px;
+}
+
+.services{
+    background:#f8fafc;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#1e293b;
+    margin-bottom:15px;
+}
+
+.why{
+    background:#1e293b;
+    color:white;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact-box{
+    margin-top:30px;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:2.2rem;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<nav>
+<div class="logo">DLA <span>BAU</span></div>
+
+<ul>
+<li><a href="#about">Über Uns</a></li>
+<li><a href="#services">Leistungen</a></li>
+<li><a href="#contact">Kontakt</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<div class="hero-content">
+<h1>Ihr Partner für Sanierung, Renovierung und Gartenpflege</h1>
+
+<p>
+DLA Bau steht für saubere Arbeit, faire Preise und zuverlässigen Service.
+Von Renovierungen über Malerarbeiten bis hin zur professionellen Gartenpflege.
+</p>
+
+<a href="#contact" class="btn">Kostenlose Anfrage</a>
+</div>
+</div>
+
+</header>
+
+<section id="about">
+
+<div class="section-title">
+<h2>Über Uns</h2>
+</div>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216" alt="Team">
+
+<div>
+<h3>Drei Freunde. Eine Vision.</h3>
+
+<br>
+
+<p>
+DLA Bau wurde von David, Leon und Arthur gegründet.
+Gemeinsam verbinden wir handwerkliches Können,
+persönliche Betreuung und professionelle Planung.
+</p>
+
+<br>
+
+<p>
+Leon bringt umfangreiche praktische Erfahrung im Handwerk mit,
+Arthur ist spezialisiert auf Garten- und Außenanlagen,
+während David Organisation, Planung und Kundenbetreuung übernimmt.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="services" class="services">
+
+<div class="section-title">
+<h2>Unsere Leistungen</h2>
+</div>
+
+<div class="service-grid">
+
+<div class="card">
+<h3>🏠 Sanierung</h3>
+<p>Renovierungen, Modernisierungen und Ausbesserungsarbeiten.</p>
+</div>
+
+<div class="card">
+<h3>🎨 Malerarbeiten</h3>
+<p>Saubere Anstriche, Wandgestaltung und Spachtelarbeiten.</p>
+</div>
+
+<div class="card">
+<h3>🪵 Bodenverlegung</h3>
+<p>Laminat, Vinyl, Parkett und Sockelleistenmontage.</p>
+</div>
+
+<div class="card">
+<h3>🌳 Gartenpflege</h3>
+<p>Pflege, Rückschnitt und Gestaltung von Außenanlagen.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="why">
+
+<div class="section-title">
+<h2>Warum DLA Bau?</h2>
+</div>
+
+<div class="why-grid">
+
+<div>
+<h3>Zuverlässig</h3>
+<p>Wir halten Termine und Absprachen ein.</p>
+</div>
+
+<div>
+<h3>Saubere Arbeit</h3>
+<p>Ordnung und Qualität stehen bei uns an erster Stelle.</p>
+</div>
+
+<div>
+<h3>Faire Preise</h3>
+<p>Transparente Angebote ohne versteckte Kosten.</p>
+</div>
+
+<div>
+<h3>Persönlich</h3>
+<p>Direkter Kontakt zu den Inhabern.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="section-title">
+<h2>Kontakt</h2>
+</div>
+
+<p>
+Sie planen ein Projekt?
+Kontaktieren Sie uns für eine unverbindliche Beratung.
+</p>
+
+<div class="contact-box">
+
+<p><strong>Telefon:</strong> +49 XXX XXXXXXX</p>
+
+<p><strong>E-Mail:</strong> info@dlabau.de</p>
+
+<p><strong>Einsatzgebiet:</strong> Memmingen und Umgebung</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 DLA Bau • Sanierung • Renovierung • Gartenpflege</p>
+
+</footer>
+
+</body>
+</html>
